@@ -25,6 +25,13 @@ This repository is the central place for my learning journey, selected coursewor
 
 ## Selected Work
 
+### Healthcare Data Quality and Statistics
+An R-based project covering dataset exploration, descriptive statistics, data cleaning, preprocessing, transformations, and visualizations using a synthetic healthcare dataset.
+
+- [Project documentation](projects/healthcare-data-quality/README.md)
+- [Main R analysis script](projects/healthcare-data-quality/R/healthcare_data_quality_analysis.R)
+- [Synthetic dataset generator](projects/healthcare-data-quality/R/generate_synthetic_healthcare_data.R)
+
 Projects will be added here as they are completed and documented.
 
 | Project | Focus | Status |
