@@ -26,19 +26,10 @@ This repository is the central place for my learning journey, selected coursewor
 ## Selected Work
 
 ### Healthcare Data Quality and Statistics
-An R-based project covering dataset exploration, descriptive statistics, data cleaning, preprocessing, transformations, and visualizations using a synthetic healthcare dataset.
+An R-based project covering dataset exploration, descriptive statistics, data cleaning, preprocessing, transformations, visualizations, and introductory machine learning using a synthetic healthcare dataset.
 
-- [Project documentation](projects/healthcare-data-quality/README.md)
-- [Main R analysis script](projects/healthcare-data-quality/R/healthcare_data_quality_analysis.R)
-- [Synthetic dataset generator](projects/healthcare-data-quality/R/generate_synthetic_healthcare_data.R)
-
-Projects will be added here as they are completed and documented.
-
-| Project | Focus | Status |
-|---|---|---|
-| Healthcare Data Analysis | Data quality, cleaning, and exploratory analysis using R | Coursework project |
-| Java Coursework Collection | Object-oriented programming and beginner Java exercises | Learning repository |
-| Data Structures Coursework | Implementing and understanding core data structures | In progress |
+- [Dedicated project repository](https://github.com/ishmalfatima189/healthcare-data-quality-analysis)
+- [Project results and model evaluation](https://github.com/ishmalfatima189/healthcare-data-quality-analysis/blob/main/RESULTS.md)
 
 ## Current Learning Goals
 
